@@ -62,6 +62,9 @@ int main() {
                 if (start == -1) {
                     start = max;
                 }
+                if (start == 0) {
+                    count++;
+                }
             }
         }
         else {
@@ -71,15 +74,14 @@ int main() {
                 if (start == 100) {
                     start = min;
                 }
+                if (start == 0) {
+                    count++;
+                }
             }
-        }
-
-        if(start == 0) {
-            count++;
         }
     }
 
-    printf("Day 1 solution: %d\n", count);
+    printf("Day 1 - Part 2 solution: %d\n", count);
 
 	return 0;
 }
